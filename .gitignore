@@ -8,3 +8,6 @@ Thumbs.db
 
 # Claude Code personal settings
 .claude/settings.local.json
+
+# Personal English study notes - kept local only (see 기획서.md 9번)
+English/
